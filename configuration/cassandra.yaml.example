@@ -1,0 +1,10 @@
+# Sanitized Cassandra 4.0.x fragment only — NOT a complete production config.
+cluster_name: 'Telecom-Lab-Cluster'
+num_tokens: 16
+listen_address: <NODE_PRIVATE_IP>
+rpc_address: <NODE_PRIVATE_IP>
+endpoint_snitch: GossipingPropertyFileSnitch
+# Configure seeds locally with verified addresses; do not publish real IPs.
+# seeds: "<NODE_1_IP>,<NODE_2_IP>"
+# Review data_file_directories, commitlog_directory, authenticator,
+# authorizer, internode_encryption and client_encryption for your environment.

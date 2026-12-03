@@ -1,0 +1,15 @@
+# Glossary
+- Coordinator: receives client request and coordinates replica work.
+- Replica: node storing a partition copy.
+- Partition key: determines partition placement/distribution.
+- Clustering column: orders rows within a partition.
+- SSTable: immutable on-disk sorted table.
+- Memtable: in-memory write structure.
+- Commit log: durable write-ahead log.
+- Compaction: merges SSTables and processes obsolete data/tombstones.
+- Repair: anti-entropy reconciliation of replicas.
+- Gossip: peer-to-peer membership/state exchange.
+- Snitch: topology awareness for replica placement.
+- Consistency level: replica response requirement.
+- Tombstone: marker for deleted/expired data.
+- Hinted handoff: temporary storage of writes for unavailable replicas, subject to configuration.

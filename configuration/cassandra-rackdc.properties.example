@@ -1,0 +1,3 @@
+# Example only; values must match actual topology.
+dc=DC1
+rack=RACK1

@@ -1,0 +1,14 @@
+# Completion Checklist
+- [ ] Day 1 baseline captured and sanitized for all nodes.
+- [ ] Architecture/topology documented.
+- [ ] Query patterns and table designs reviewed.
+- [ ] CQL tested in isolated learning keyspace.
+- [ ] Read-only scripts reviewed and safely executed.
+- [ ] Security/RBAC design documented.
+- [ ] Daily DBA checklist completed.
+- [ ] Repair/maintenance runbooks reviewed.
+- [ ] Backup and isolated restore test completed with evidence.
+- [ ] Monitoring panels/alerts documented.
+- [ ] Incident RCAs written from evidence or labeled simulations.
+- [ ] Upgrade/migration plans checked against exact release docs.
+- [ ] No secrets, real customer data or sensitive infrastructure details committed.
